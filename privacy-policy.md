@@ -1,7 +1,7 @@
 # DOSR-AI Privacy Policy
 
 **Effective Date:** May 27, 2026
-**Last Updated:** November 18, 2026
+**Last Updated:** December 10, 2026
 
 ---
 
@@ -72,13 +72,25 @@ Our commitment to privacy means we have actively chosen not to collect the follo
 
 - **Location data** — We do not request or collect your precise or approximate location.
 - **Contacts** — We do not access your phone's contact list.
-- **Microphone** — We do not access your microphone.
+- **Microphone** — Only when you tap a mic button (for example, to speak a food into Quick log or describe your goals). Your words are turned into text by your phone's own speech service (Apple or Google). We receive only the text, never a recording, and we do not store audio.
 - **Camera and photo library** — We do not access these except at the specific moment you choose to upload a photo (e.g., setting an avatar).
 - **Advertising identifiers** — We do not use Apple's IDFA, Google's Advertising ID, or any other identifier for advertising purposes. We do not present Apple's App Tracking Transparency prompt because we do not track you.
 - **Cross-app or cross-site tracking** — We do not monitor your activity in other apps or on websites.
-- **Other health app data** — We do not pull data from Apple Health, Google Fit, Garmin, Fitbit, or any other health platform on your device.
+- **Other health app data** — Apart from Apple Health and Health Connect, which you can switch on yourself (see "Apple Health and Health Connect" below), we do not pull data from Google Fit, Garmin, Fitbit, or any other health platform on your device.
 - **Email contents or messaging metadata** — We do not access any of your personal communications outside the App.
 - **Biometric data** — We do not collect fingerprints, face data, or other biometric information. (Note: If you choose to unlock the App with Face ID or Touch ID in a future update, that authentication is handled entirely by your device's operating system, and we never receive your biometric data.)
+
+---
+
+## Apple Health and Health Connect
+
+If you choose to connect DOSR-AI to Apple Health (iOS) or Health Connect (Android), the App asks your phone for permission first, and you can turn it off at any time in the App or in your phone's settings.
+
+- **What we read:** your body weight and your step count.
+- **What we write:** the workouts (including cardio) and the water you log in DOSR-AI.
+- **How it is used:** only to show your own data inside the App (for example, a weigh-in from your scale appears in your weight history). Weigh-ins you bring in are saved to your DOSR-AI account so they sync across your devices. They are never sent to the AI coach or any AI provider.
+- **What we never do:** we do not use data from Apple Health or Health Connect for advertising or marketing, we do not sell it, and we do not share it with third parties or data brokers. We do not use it to train AI models.
+- DOSR-AI's use of information received from Health Connect follows the Health Connect Permissions policy, including its Limited Use requirements.
 
 ---
 
